@@ -1,0 +1,51 @@
+.creative{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card{
+    margin-left: 15px;
+}
+.model{
+    font-size: 15px;
+    font-weight: 600;
+}
+.lenght{
+    margin-left: 205px;
+    margin-top: -62px;
+    font-size: 15px;
+    font-weight: 600;   
+}
+#serene{
+    height: 17rem;
+}
+.creative_1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.cursive{
+    font-size: 40px;
+    font-weight: normal;
+    font-family: 'Black Rose';
+}
+.creative_2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.creative_3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.creative_4{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.creative_5{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

@@ -1,0 +1,149 @@
+body{
+    margin: 0;
+}
+header{
+    background-color: black;
+    height: 130px;
+}
+#header{
+    height: 100px;
+    width: 100px;
+    margin-top: 5px;
+    margin-left: 20px;
+}
+.nav_links{
+    margin-left: 220px;
+    margin-top: -80px;
+    font-size: 20px;
+}
+#banner{
+height: 600px;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+a:hover{
+    text-decoration: underline;
+}
+.services{
+    font-size: 30px;
+    text-align: center;
+}
+#nice{
+    height: 500px;
+    width: 400px;
+    object-fit: cover;
+    vertical-align: middle;
+}
+.wrapper{
+    padding: 0 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5rem;
+}
+.luxury{
+    font-size: 20px;
+    font-weight: 500;
+}
+.intro{
+flex: 1;
+}
+.virtual{
+    padding: 0 15px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 5rem;
+}
+#sailing{
+    height: 500px;
+    width: 400px;
+    object-fit: cover;
+    vertical-align: middle;
+}
+.Space{
+    padding: 0 15px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 5rem;
+}
+#fishing{
+    height: 500px;
+    width: 400px;
+    object-fit: cover;
+    vertical-align: middle;
+}
+/* Footer Code */
+footer {
+  background-color: #000; /* Black background */
+  color: #fff; /* White text */
+  padding: 50px 20px 20px;
+  font-family: "Poppins", sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-about,
+.footer-links,
+.footer-social {
+  flex: 1;
+  min-width: 250px;
+  margin: 10px;
+}
+
+.footer-about h3 {
+  color: #fff;
+  margin-bottom: 10px;
+  font-size: 1.5em;
+}
+
+.footer-links h4,
+.footer-social h4 {
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li {
+  margin: 8px 0;
+}
+
+.footer-links ul li a,
+.footer-social a {
+  color: #ccc;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-links ul li a:hover,
+.footer-social a:hover {
+  color: #00bcd4; /* Aqua hover color */
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 40px;
+  border-top: 1px solid #333;
+  padding-top: 15px;
+  font-size: 0.9em;
+  color: #aaa;
+}
+
